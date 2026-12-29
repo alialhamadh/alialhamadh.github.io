@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خطط رحلة بالي</title>
+<meta property="og:title" content="خطط رحلة بالي"><meta property="og:description" content="اختر عدد أيامك، وبدّل أي يوم بين السياحة والأكشن."><meta property="og:type" content="website"><meta property="og:url" content="https://alialhamadh.qd.je/bali/"><meta property="og:image" content="https://alialhamadh.qd.je/header.jpg"><meta property="og:locale" content="ar_SA"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../ali.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Beiruti:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04193a);--ink:light-dark(#0a1f3d,#eef5ff);--soft:light-dark(#4d6180,#a9bfdf);--line:light-dark(#d3e2f5,#17386b);--sea:#0060de;--deep:#004db3;--sun:#fdce28;--sunink:#1a1400;--mark:light-dark(#0060de,#fdce28);--wash:light-dark(#e3f6fd,#0a2850)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 Beiruti,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul{margin:0}h1,h2{line-height:1.1;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(40px,9vw,64px)}h2{font-size:clamp(32px,6vw,44px)}h3{font-size:22px;line-height:1.25;font-weight:700}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1080px;margin:auto}
+header{background:var(--sea) url(../header.jpg) center 45%/cover;color:#fff;min-height:min(62vh,600px);padding-bottom:20px;display:flex;align-items:end;position:relative}
+header::before{content:"";position:absolute;inset:0;background:linear-gradient(#0060de00 60%,#0060dee6 84%,#0060de)}
+header .in{position:relative;width:100%;margin-block:auto 0}header p{font-size:20px;max-width:34em;margin-top:8px}header h1{color:var(--sun)}
+.pick{background:var(--sea);color:#fff;padding-top:9px;margin-top:-1px;position:relative}
+.days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+button{font:inherit;cursor:pointer;border:0;color:inherit;min-height:44px}
+button:focus-visible,a:focus-visible{outline:3px solid #10d4f3;outline-offset:2px}
+.days button{background:var(--deep);border-radius:12px;padding:10px 4px;line-height:1.1}
+.days b{display:block;font-size:34px;font-weight:800}
+.days button[aria-pressed=true]{background:#fff;color:var(--sea)}
+.all{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:18px}
+.seg{display:inline-flex;border-radius:10px;overflow:hidden;background:var(--deep)}
+.seg button{background:none;padding:6px 16px}
+.seg button[aria-pressed=true]{background:var(--sun);color:var(--sunink);font-weight:700}
+.sum{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-top:22px}
+.sum b{font-size:clamp(40px,10vw,60px);line-height:1;font-weight:800}
+.pick small{display:block;margin-top:8px;font-size:16px;color:#e3efff}
+.day{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 14px;padding:18px 0;border-top:1px solid var(--line)}
+.day:first-child{border:0}.day>b{font-size:36px;line-height:1;font-weight:800;color:var(--mark)}
+.day p{font-size:19px;font-weight:500}.day small,.note{color:var(--soft);font-size:16px}
+.day .seg{background:var(--wash);margin-top:10px}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{background:var(--sun);color:var(--sunink);font-weight:700;border-radius:12px;padding:10px 22px;text-decoration:none;display:inline-block;min-height:44px}
+nav{display:flex;gap:8px;overflow-x:auto;margin:18px 0 8px;padding-bottom:6px}
+nav a{flex:none;color:inherit;text-decoration:none;background:var(--bg);border-radius:10px;padding:8px 14px;min-height:44px}
+.reg{background:var(--wash)}
+.area{padding:26px 0;border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px 40px;margin-top:12px}
+.cols h4{margin:6px 0 2px;font-size:18px;color:var(--mark)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:9px 0;border-top:1px solid var(--line)}
+.row span:last-child{text-align:end;white-space:nowrap}.row b{font-weight:700}.row small{display:block;color:var(--soft);font-size:15px}
+.rate{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px 40px;margin:18px 0 30px}
+.rate strong{display:block;font-size:clamp(44px,9vw,64px);line-height:1;font-weight:800;color:var(--mark)}
+.bar{margin-top:10px}.bar div{background:var(--wash);border-radius:8px;margin-top:3px;overflow:hidden}
+.bar i{display:block;font-style:normal;background:var(--sea);color:#fff;padding:5px 12px;white-space:nowrap;border-radius:8px}
+.card{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+.card>b{font-size:19px}
+ol{padding-inline-start:1.4em}li{padding:6px 0}li::marker{color:var(--mark);font-weight:800}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px 48px}
+.warn{background:var(--sun);color:var(--sunink)}.warn p{margin-top:8px;max-width:60ch}
+footer{background:var(--sea);color:#fff}footer .in{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+footer img{width:72px;height:72px;border-radius:50%;object-fit:cover}footer p{flex:1 1 220px}
+@media(min-width:800px){#plan{columns:2;column-gap:56px}.day{break-inside:avoid}}
+.me{position:absolute;left:0;bottom:-20px;height:min(54vh,520px);width:auto;-webkit-mask:linear-gradient(#000 84%,#0000);mask:linear-gradient(#000 84%,#0000)}
+@media(max-width:999px){header{background-size:max(100vw,764px) auto;background-position:center -48px;background-repeat:no-repeat;min-height:530px}header::before{background:linear-gradient(#0060de00 200px,#0060de 375px)}.me{height:300px;left:-6px}header h1,header p{width:calc(100% - 186px)}}
+.home{position:absolute;top:16px;right:max(5vw,16px);z-index:2;background:#004db3;color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:8px 16px;min-height:44px}
+</style></head><body>
+<header class="band"><a class="home" href="../">الرئيسية</a><div class="in"><img class="me" src="../ali-hero.webp" alt="علي الحماده مكتف يدينه"><h1>خطط رحلة بالي</h1><p>اختر عدد أيامك، وبدّل أي يوم بين السياحة والأكشن.</p></div></header>
+<section class="band pick"><div class="in">
+<div class="days" id="days" role="group" aria-label="عدد الأيام"></div>
+<div class="all"><span>خل الرحلة كلها:</span><span class="seg" id="all"><button data-m="s">سياحة</button><button data-m="a">أكشن</button></span></div>
+<div class="sum" aria-live="polite"><b id="sum"></b><span id="who"></span></div>
+<small>للشخص، تذاكر وأنشطة بس. ما تشمل الطيران والسكن والأكل والمواصلات والفيزا.</small>
+</div></section>
+<main>
+<section class="band"><div class="in"><h2 id="ttl"></h2><div id="plan" style="margin-top:14px"></div>
+<div class="act"><button class="btn" id="copy">انسخ خطتي</button></div>
+<p class="note" style="margin-top:18px">الطلعة لبركان باتور من أوبود حوالي 2 إلى 3 ونص الفجر. وإذا البحر هايج يوم نوسا بينيدا لا تغامر بالقارب، وخل بداله تاناه لوت أو يوم في سيمنياك. والكانيونينغ والسفاري والغوص بالرخصة تزيد على المجموع.</p>
+</div></section>
+<section class="band reg"><div class="in"><h2>كل منطقة وتذاكرها</h2><p class="note" style="margin-top:8px">الحساب على 4,900 روبية للريال، والأسعار للشخص.</p><nav id="nav" aria-label="المناطق"></nav><div id="areas"></div></div></section>
+<section class="band"><div class="in"><h2>الفلوس: وين تصرف وكيف</h2>
+<div class="rate"><div><strong>4,900</strong>روبية للريال تقريباً، سعر السوق في 28 ديسمبر 2026. اللي يوصلك فعلياً أقل بشوي.</div>
+<div><h3>الفرق على كل 1,000 ريال: حوالي 100 ريال</h3><div class="bar">البطاقة<div><i style="width:100%">4,830 روبية للريال</i></div></div><div class="bar">محل الصرافة<div><i style="width:90%">4,350 روبية للريال</i></div></div><p class="note">من رحلة علي في بالي.</p></div></div>
+<h3>أي بطاقة تاخذ معك؟</h3><div id="cards" style="margin-top:10px"></div>
+<p style="margin-top:16px"><b>إذا بنكك ياخذ رسوم:</b> ادفع بالبطاقة في الأماكن الكبيرة، واسحب مبلغ كبير مرة وحدة بدل مرات صغيرة. أو خذ معك دولار كاش وصرّفه في محل مرخص.</p>
+</div></section>
+<section class="band warn"><div class="in"><h2>احجز الألعاب البحرية أونلاين</h2><p>الباراشوت 315 ألف روبية أونلاين، ونفسه على الشباك 1.2 مليون. والفلاي بورد 505 ألف بدل 2 مليون.</p></div></section>
+<section class="band"><div class="in two"><div><h2>عند الصراف والصرافة</h2><ol>
+<li>اختر دائماً الدفع بالروبية. إذا سألك الجهاز «تدفع بالريال؟» قل لا، لأن سعره أغلى.</li>
+<li>اسحب من صراف داخل فرع بنك، مثل BCA أو BNI. الحد غالباً بين مليون وربع و3 مليون في المرة.</li>
+<li>إذا طلعت لك رسوم إضافية على الشاشة، ألغِ وجرّب بنك ثاني.</li>
+<li>محل الصرافة لازم عليه لوحة <bdi>Authorized Money Changer</bdi> ورمز بنك إندونيسيا.</li>
+<li>سعر أعلى من السوق في دكان صغير فخ. وعد فلوسك أنت آخر واحد قبل ما تطلع.</li>
+<li>خل معك كاش، لأن أماكن مثل تاناه لوت وليمبويانغ ما تقبل البطاقة.</li></ol></div>
+<div><h2>قبل ما تروح</h2><ol>
+<li><b>الغوص والطيارة:</b> لا تطير بعد الغوص بأقل من 24 ساعة، ولا تطلع الجبال بعده على طول.</li>
+<li><b>الطيران الشراعي:</b> موسمه تقريباً من أبريل إلى أكتوبر، وفي المطر ممكن يوقف.</li>
+<li><b>الرافتنج في المطر:</b> النهر يصير أقوى. اسأل الشركة عن حالته في نفس اليوم.</li>
+<li><b>الدباب:</b> لازم رخصة دولية فيها خانة الدراجة النارية. ما عندك؟ خذ سيارة بسواق. وصوّره فيديو قبل ما تستلمه.</li>
+<li><b>الفيزا:</b> السعودي ياخذها عند الوصول بـ 500 ألف روبية (حوالي 102 ريال) لمدة 30 يوم. غير السعودي يتأكد من موقع الهجرة الإندونيسية.</li>
+<li><b>بطاقة الوصول الإلكترونية:</b> مجانية، وتتعبى قبل السفر بيومين أو ثلاثة. لا تدفع لأي موقع يطلب عليها فلوس.</li>
+<li><b>الموسم:</b> المطر تقريباً من نوفمبر إلى مارس. خل الأماكن المفتوحة الصبح.</li>
+<li><b>يوم الصمت، 8 مارس 2027:</b> المطار يسكر 24 ساعة، وما تطلع من فندقك.</li>
+<li><b>الأكل:</b> اسأل «حلال؟» قبل ما تطلب، خصوصاً في أوبود.</li></ol></div></div></section>
+</main>
+<footer class="band"><div class="in"><img src="../ali.jpg" alt="علي الحماده"><p><b>علي الحماده</b><br>الفلوقات كاملة على القناة. الأسعار تقريبية (ديسمبر 2026) وتتغير، فتأكد قبل ما تدفع.</p><a class="btn" href="https://www.youtube.com/@ali.alhamadh">شوف الفلوقات</a></div></footer>
+<script>
+{
+const DATA={"P":{"uluwatu":{"t":"منحدرات أولواتو","lo":12.244897959183673,"hi":12.244897959183673,"l":"60 ألف روبية"},"kecak":{"t":"عرض الكيتشاك مع الغروب","lo":30.612244897959183,"hi":30.612244897959183,"l":"150 ألف روبية"},"gwk":{"t":"تمثال GWK العملاق","lo":30.612244897959183,"hi":30.612244897959183,"l":"150 ألف روبية"},"padang":{"t":"شاطئ بادانغ بادانغ","lo":3.061224489795918,"hi":3.061224489795918,"l":"15 ألف روبية"},"melasti":{"t":"شاطئ ميلاستي","lo":2.0408163265306123,"hi":3.061224489795918,"l":"10 إلى 15 ألف روبية"},"tanahlot":{"t":"تاناه لوت وقت الغروب","lo":15.306122448979592,"hi":15.306122448979592,"l":"75 ألف روبية"},"waterbom":{"t":"ألعاب ووتر بوم المائية","lo":101.0204081632653,"hi":153.0612244897959,"l":"495 إلى 750 ألف روبية"},"monkey":{"t":"غابة القرود","lo":26.530612244897956,"hi":26.530612244897956,"l":"130 ألف روبية"},"tegal":{"t":"مدرجات رز تيغالالانغ","lo":5.1020408163265305,"hi":10.204081632653061,"l":"25 إلى 50 ألف روبية"},"tegen":{"t":"شلال تيغينونغان","lo":6.122448979591836,"hi":6.122448979591836,"l":"30 ألف روبية"},"tibu":{"t":"شلال تيبومانا","lo":5.1020408163265305,"hi":5.1020408163265305,"l":"25 ألف روبية"},"kanto":{"t":"شلال كانتو لامبو","lo":5.1020408163265305,"hi":5.1020408163265305,"l":"25 ألف روبية"},"cepung":{"t":"شلال توكاد تشيبونغ (داخل كهف)","lo":7.142857142857142,"hi":7.142857142857142,"l":"35 ألف روبية"},"gajah":{"t":"كهف الفيل","lo":10.204081632653061,"hi":10.204081632653061,"l":"50 ألف روبية"},"safari":{"t":"سفاري بالي","lo":132.6530612244898,"hi":151.0204081632653,"l":"650 إلى 740 ألف روبية"},"kinta":{"t":"منطقة كينتاماني وبحيرة باتور","lo":10.204081632653061,"hi":10.204081632653061,"l":"50 ألف روبية"},"hot":{"t":"حمامات باتور الحارة على البحيرة","lo":36.73469387755102,"hi":36.73469387755102,"l":"180 ألف روبية"},"ulun":{"t":"بحيرة براتان والمعبد العائم","lo":20.408163265306122,"hi":20.408163265306122,"l":"100 ألف روبية"},"jati":{"t":"مدرجات رز جاتيلويه","lo":15.306122448979592,"hi":15.306122448979592,"l":"75 ألف روبية"},"handara":{"t":"بوابة هاندارا","lo":10.204081632653061,"hi":10.204081632653061,"l":"50 ألف روبية"},"banyu":{"t":"شلالات بانيومالا التوأم","lo":10.204081632653061,"hi":10.204081632653061,"l":"50 ألف روبية"},"munduk":{"t":"شلالات موندوك","lo":4.081632653061225,"hi":9.183673469387754,"l":"20 إلى 45 ألف روبية"},"seku":{"t":"شلال سيكومبول مع المشي والمرشد","lo":30.612244897959183,"hi":51.0204081632653,"l":"150 إلى 250 ألف روبية"},"wana":{"t":"مطل واناغيري على البحيرتين","lo":30.612244897959183,"hi":30.612244897959183,"l":"150 ألف روبية"},"lemp":{"t":"بوابة ليمبويانغ (بوابة السماء) مع الباص","lo":30.612244897959183,"hi":30.612244897959183,"l":"150 ألف روبية"},"tirta":{"t":"حدائق تيرتا غانغا","lo":18.36734693877551,"hi":18.36734693877551,"l":"90 ألف روبية"},"ujung":{"t":"قصر تامان أوجونغ المائي","lo":20.408163265306122,"hi":20.408163265306122,"l":"100 ألف روبية"},"pen":{"t":"رسم دخول نوسا بينيدا","lo":5.1020408163265305,"hi":5.1020408163265305,"l":"25 ألف روبية"},"keling":{"t":"منحدر كلينغكينغ","lo":5.1020408163265305,"hi":5.1020408163265305,"l":"25 ألف روبية"},"diamond":{"t":"شاطئ دايموند","lo":7.142857142857142,"hi":7.142857142857142,"l":"35 ألف روبية"},"atuh":{"t":"شاطئ أتوه","lo":2.0408163265306123,"hi":5.1020408163265305,"l":"10 إلى 25 ألف روبية"},"boat":{"t":"القارب من سانور، رايح وراجع","lo":82.5,"hi":127.5,"l":"22 إلى 34 دولار"},"surf":{"t":"درس سيرف للمبتدئين (ساعة ونص، مع اللوح)","lo":67.5,"hi":67.5,"l":"18 دولار"},"para":{"t":"باراشوت بحري (باراسيلنغ)","lo":64.28571428571428,"hi":64.28571428571428,"l":"315 ألف روبية"},"jet":{"t":"جت سكي","lo":47.95918367346938,"hi":47.95918367346938,"l":"235 ألف روبية"},"fly":{"t":"فلاي بورد (تطير فوق الماي)","lo":103.0612244897959,"hi":103.0612244897959,"l":"505 ألف روبية"},"walk":{"t":"المشي في قاع البحر بخوذة","lo":76.53061224489795,"hi":76.53061224489795,"l":"375 ألف روبية"},"dive1":{"t":"غوص تجريبي للمبتدئين","lo":76.53061224489795,"hi":76.53061224489795,"l":"375 ألف روبية"},"parag":{"t":"طيران شراعي فوق منحدرات تيمبيس (15 دقيقة)","lo":183.6734693877551,"hi":204.0816326530612,"l":"900 إلى 1,000 ألف روبية"},"raft":{"t":"رافتنج نهر أيونغ (حوالي ساعتين)","lo":105.0,"hi":112.5,"l":"28 إلى 30 دولار"},"atv":{"t":"دباب 4 كفرات في الغابة والكهف (ساعة ونص إلى ساعتين)","lo":126.53061224489795,"hi":140.81632653061223,"l":"620 إلى 690 ألف روبية"},"jeep":{"t":"شروق بركان باتور بالجيب","lo":93.75,"hi":187.5,"l":"25 إلى 50 دولار"},"trek":{"t":"شروق بركان باتور مشي","lo":56.25,"hi":97.5,"l":"15 إلى 26 دولار"},"canyon":{"t":"كانيونينغ: نزول الشلالات بالحبال","lo":371.25,"hi":562.5,"l":"99 إلى 150 دولار"},"aling":{"t":"شلال ألينغ ألينغ: قفز وزحاليق طبيعية مع مرشد","lo":25.51020408163265,"hi":25.51020408163265,"l":"125 ألف روبية"},"dolph":{"t":"دلافين لوفينا مع الشروق","lo":101.25,"hi":101.25,"l":"27 دولار"},"dive2":{"t":"غوص تجريبي غطستين في أميد (منطقة سفينة تولامبين الغارقة)","lo":306.1224489795918,"hi":306.1224489795918,"l":"1,500 ألف روبية"},"manta":{"t":"سنوركل مع المانتا + جولة الجزيرة + غدا، شامل القارب","lo":202.5,"hi":281.25,"l":"54 إلى 75 دولار"},"divem":{"t":"غوص يوم كامل حول الجزر (غطستين، لأصحاب الرخصة)","lo":346.93877551020404,"hi":346.93877551020404,"l":"1,700 ألف روبية"},"pandawa":{"t":"شاطئ بانداوا","lo":5.1020408163265305,"hi":9.183673469387754,"l":"25 إلى 45 ألف روبية"}},"plans":{"5":[{"s":"الوصول، ثم غروب شاطئ كوتا وعشا في سيمنياك","sk":[],"a":"الوصول، ثم درس سيرف في كوتا قبل الغروب (وصلت متأخر؟ خله الصبح)","ak":["surf"],"n":"الجنوب"},{"s":"شاطئ ميلاستي، تمثال GWK، ثم منحدرات أولواتو وعرض الغروب","sk":["melasti","gwk","uluwatu","kecak"],"a":"الصبح تانجونغ بينوا: باراشوت + جت سكي + غوص تجريبي، والعصر أولواتو","ak":["para","jet","dive1","uluwatu"],"n":"الجنوب"},{"s":"الطريق لأوبود: شلال تيغينونغان، ثم غابة القرود","sk":["tegen","monkey"],"a":"رافتنج نهر أيونغ، ثم شلال تيغينونغان","ak":["raft","tegen"],"n":"أوبود"},{"s":"ممشى كامبوهان بدري، مدرجات تيغالالانغ، ثم شلال تيبومانا","sk":["tegal","tibu"],"a":"دباب 4 كفرات الصبح، ثم مدرجات تيغالالانغ","ak":["atv","tegal"],"n":"أوبود"},{"s":"فطور هادي ثم المطار","sk":[],"a":"نفسه","ak":[],"n":"—"}],"7":[{"s":"الوصول، ثم غروب شاطئ كوتا وعشا في سيمنياك","sk":[],"a":"الوصول، ثم درس سيرف في كوتا قبل الغروب (وصلت متأخر؟ خله الصبح)","ak":["surf"],"n":"الجنوب"},{"s":"شاطئ ميلاستي، تمثال GWK، ثم منحدرات أولواتو وعرض الغروب","sk":["melasti","gwk","uluwatu","kecak"],"a":"الصبح تانجونغ بينوا: باراشوت + جت سكي + غوص تجريبي، والعصر أولواتو","ak":["para","jet","dive1","uluwatu"],"n":"الجنوب"},{"s":"الطريق لأوبود: شلال تيغينونغان، ثم غابة القرود","sk":["tegen","monkey"],"a":"رافتنج نهر أيونغ، ثم شلال تيغينونغان","ak":["raft","tegen"],"n":"أوبود"},{"s":"ممشى كامبوهان بدري، مدرجات تيغالالانغ، ثم شلال تيبومانا","sk":["tegal","tibu"],"a":"دباب 4 كفرات الصبح، ثم مدرجات تيغالالانغ","ak":["atv","tegal"],"n":"أوبود"},{"s":"شروق بركان باتور بالجيب، ثم الحمامات الحارة على البحيرة، ثم سانور","sk":["jeep","hot"],"a":"شروق بركان باتور مشي للقمة، ثم الحمامات الحارة، ثم سانور","ak":["trek","hot"],"n":"سانور"},{"s":"نوسا بينيدا: كلينغكينغ، بروكن بيتش، أنجلز بيلابونغ، كريستال باي","sk":["boat","pen","keling"],"a":"نوسا بينيدا: سنوركل مع المانتا، ثم منحدر كلينغكينغ","ak":["manta","pen","keling"],"n":"سانور"},{"s":"ممشى سانور على البحر ثم المطار","sk":[],"a":"نفسه","ak":[],"n":"—"}],"10":[{"s":"الوصول، ثم غروب شاطئ كوتا وعشا في سيمنياك","sk":[],"a":"الوصول، ثم درس سيرف في كوتا قبل الغروب (وصلت متأخر؟ خله الصبح)","ak":["surf"],"n":"الجنوب"},{"s":"شاطئ ميلاستي، تمثال GWK، ثم منحدرات أولواتو وعرض الغروب","sk":["melasti","gwk","uluwatu","kecak"],"a":"الصبح تانجونغ بينوا: باراشوت + جت سكي + غوص تجريبي، والعصر أولواتو","ak":["para","jet","dive1","uluwatu"],"n":"الجنوب"},{"s":"الطريق لأوبود: شلال تيغينونغان، ثم غابة القرود","sk":["tegen","monkey"],"a":"رافتنج نهر أيونغ، ثم شلال تيغينونغان","ak":["raft","tegen"],"n":"أوبود"},{"s":"ممشى كامبوهان بدري، مدرجات تيغالالانغ، ثم شلال تيبومانا","sk":["tegal","tibu"],"a":"دباب 4 كفرات الصبح، ثم مدرجات تيغالالانغ","ak":["atv","tegal"],"n":"أوبود"},{"s":"شروق بركان باتور بالجيب، ثم الحمامات الحارة على البحيرة","sk":["jeep","hot"],"a":"شروق بركان باتور مشي للقمة، ثم الحمامات الحارة","ak":["trek","hot"],"n":"أوبود"},{"s":"مدرجات جاتيلويه، ثم بحيرة براتان","sk":["jati","ulun"],"a":"نفسه","ak":["jati","ulun"],"n":"موندوك"},{"s":"شلال سيكومبول، ثم مطل واناغيري على البحيرتين","sk":["seku","wana"],"a":"كانيونينغ أو قفز شلال ألينغ ألينغ","ak":["aling"],"n":"موندوك"},{"s":"شلالات بانيومالا وبوابة هاندارا، ثم غروب تاناه لوت","sk":["banyu","handara","tanahlot"],"a":"نفسه","ak":["banyu","handara","tanahlot"],"n":"سانور"},{"s":"نوسا بينيدا: كلينغكينغ، بروكن بيتش، أنجلز بيلابونغ، كريستال باي","sk":["boat","pen","keling"],"a":"نوسا بينيدا: سنوركل مع المانتا، ثم منحدر كلينغكينغ","ak":["manta","pen","keling"],"n":"سانور"},{"s":"ممشى سانور ثم المطار","sk":[],"a":"نفسه","ak":[],"n":"—"}],"15":[{"s":"الوصول، ثم غروب شاطئ كوتا وعشا في سيمنياك","sk":[],"a":"نفسه","ak":[],"n":"الجنوب"},{"s":"شاطئ ميلاستي، تمثال GWK، ثم منحدرات أولواتو وعرض الغروب","sk":["melasti","gwk","uluwatu","kecak"],"a":"الصبح تانجونغ بينوا: باراشوت + جت سكي + غوص تجريبي، والعصر أولواتو","ak":["para","jet","dive1","uluwatu"],"n":"الجنوب"},{"s":"الصبح ووتر بوم أو مقاهي سيمنياك، ثم غروب تاناه لوت","sk":["waterbom","tanahlot"],"a":"درس سيرف في كوتا، ثم غروب تاناه لوت","ak":["surf","tanahlot"],"n":"الجنوب"},{"s":"الطريق لأوبود: شلال تيغينونغان، ثم غابة القرود","sk":["tegen","monkey"],"a":"رافتنج نهر أيونغ، ثم شلال تيغينونغان","ak":["raft","tegen"],"n":"أوبود"},{"s":"ممشى كامبوهان بدري، مدرجات تيغالالانغ، ثم شلال تيبومانا","sk":["tegal","tibu"],"a":"دباب 4 كفرات الصبح، ثم مدرجات تيغالالانغ","ak":["atv","tegal"],"n":"أوبود"},{"s":"شروق بركان باتور بالجيب، ثم الحمامات الحارة على البحيرة","sk":["jeep","hot"],"a":"شروق بركان باتور مشي للقمة، ثم الحمامات الحارة","ak":["trek","hot"],"n":"أوبود"},{"s":"سفاري بالي، أو شلال توكاد تشيبونغ وكهف الفيل","sk":["cepung","gajah"],"a":"شلال توكاد تشيبونغ وشلال كانتو لامبو","ak":["cepung","kanto"],"n":"أوبود"},{"s":"مدرجات جاتيلويه، ثم بحيرة براتان","sk":["jati","ulun"],"a":"نفسه","ak":["jati","ulun"],"n":"موندوك"},{"s":"شلال سيكومبول، ثم مطل واناغيري على البحيرتين","sk":["seku","wana"],"a":"كانيونينغ أو قفز شلال ألينغ ألينغ","ak":["aling"],"n":"موندوك"},{"s":"دلافين لوفينا مع الشروق، ثم الطريق الساحلي لأميد","sk":["dolph"],"a":"نفسه","ak":["dolph"],"n":"أميد"},{"s":"بوابة ليمبويانغ بدري، حدائق تيرتا غانغا، ثم سانور","sk":["lemp","tirta"],"a":"غوص في منطقة سفينة تولامبين، ثم سانور","ak":["dive2"],"n":"سانور"},{"s":"نوسا بينيدا، الغرب: كلينغكينغ وبروكن بيتش وأنجلز بيلابونغ","sk":["boat","pen","keling"],"a":"نوسا بينيدا: سنوركل مع المانتا، ثم كلينغكينغ","ak":["manta","pen","keling"],"n":"نوسا بينيدا"},{"s":"شرق الجزيرة: شاطئ دايموند وشاطئ أتوه","sk":["diamond","atuh"],"a":"نفسه، أو غوص لأصحاب الرخصة","ak":["diamond","atuh"],"n":"نوسا بينيدا"},{"s":"الرجعة لبالي، راحة وتسوق","sk":[],"a":"نفسه","ak":[],"n":"الجنوب"},{"s":"المطار","sk":[],"a":"نفسه","ak":[],"n":"—"}]},"regs":[{"t":"الجنوب: كوتا وسيمنياك وأولواتو","d":"البحر والسيرف والمولات والمقاهي وأحلى غروب. قريبة من المطار.","k":["uluwatu","kecak","gwk","padang","melasti","pandawa","tanahlot","waterbom"],"x":[["شاطئ كوتا، سيمنياك، جيمباران","مجاني"]],"a":["surf","parag"]},{"t":"تانجونغ بينوا (جنب نوسا دوا)","d":"عاصمة الألعاب البحرية في بالي.","k":[],"x":[],"a":["para","jet","fly","walk","dive1"]},{"t":"أوبود: الغابات وحقول الرز","d":"طبيعة وشلالات، والرافتنج والدباب الأربع كفرات.","k":["monkey","tegal","tegen","tibu","kanto","cepung","gajah","safari"],"x":[["ممشى تلة كامبوهان","مجاني"]],"a":["raft","atv"]},{"t":"كينتاماني: البركان والبحيرة اللي وسط الجبال","d":"بركان باتور وتحته أكبر بحيرة في بالي، والجو بارد.","k":["kinta","hot"],"x":[],"a":["jeep","trek"]},{"t":"الشمال: بيدوغول وموندوك ولوفينا","d":"بحيرات بين الجبال وأقوى الشلالات.","k":["ulun","jati","handara","banyu","munduk","seku","wana"],"x":[],"a":["dolph","aling","canyon"]},{"t":"الشرق: أميد وليمبويانغ","d":"بوابة السماء، والغوص على سفينة غارقة من الحرب العالمية الثانية.","k":["lemp","tirta","ujung"],"x":[],"a":["dive2"]},{"t":"جزيرة نوسا بينيدا","d":"أقوى مناظر بالي: منحدر كلينغكينغ وأسماك المانتا.","k":["boat","pen","keling","diamond","atuh"],"x":[["بروكن بيتش، أنجلز بيلابونغ، كريستال باي","مجاني (المواقف بس)"]],"a":["manta","divem"]}],"cards":[["السعودية","D360 بطاقة الحساب الجاري","الشراء برا بدون رسوم دولية، و5 سحوبات كاش دولية مجانية كل شهر. بعدها 3% (بحد أقصى 25 ريال) + 2% من المبلغ"],["الإمارات","FAB Travel أو ADCB Traveller","بدون رسوم عمليات دولية. بطاقات ائتمان لها شروط راتب، وتأكد من رسم تحويل العملة"],["قطر","بطاقة QNB متعددة العملات","فيها 6 عملات مو منها الروبية، فاسأل عن رسم الروبية قبل السفر"],["الكويت","اسأل بنكك","تعرفة وياي/الوطني فيها حوالي 2.75% على العملة الأجنبية"],["البحرين","اسأل بنكك","بنك ila ياخذ حوالي 3% على السحب الدولي"],["عُمان","اسأل بنكك","بطاقة «بديل» للسفر من البنك الوطني فيها 2.75% إذا العملة مو من عملاتها"]],"who":{"5":"أول مرة ووقتك قصير","7":"أشهر الأماكن كلها","10":"تبي الجبال والشلالات بعد","15":"تلف بالي كاملة"}};
+const $=i=>document.getElementById(i),R=(a,b)=>a===b?a.toLocaleString('en'):a.toLocaleString('en')+' إلى '+b.toLocaleString('en');
+const {P,plans,regs,cards,who}=DATA,unit=n=>n<11?'أيام':'يوم';
+let st={n:7,m:{}};
+try{const o=JSON.parse(localStorage.getItem('bali-plan'));if(o&&plans[o.n])st={n:o.n,m:o.m||{}}}catch(e){}
+const h=/^#plan-(\d+)$/.exec(location.hash);if(h&&plans[h[1]])st.n=+h[1];
+const same=d=>d.a==='نفسه',mode=i=>(st.m[st.n]||{})[i]||'s';
+const keys=(d,i)=>same(d)||mode(i)==='s'?d.sk:d.ak,text=(d,i)=>same(d)||mode(i)==='s'?d.s:d.a;
+const add=k=>k.reduce((t,x)=>[t[0]+P[x].lo,t[1]+P[x].hi],[0,0]);
+const total=()=>add(plans[st.n].flatMap(keys)).map(x=>Math.round(x/10)*10);
+const put=(i,m)=>{(st.m[st.n]??={})[i]=m};
+function draw(){
+ const D=plans[st.n],t=total();
+ $('days').innerHTML=Object.keys(plans).map(n=>`<button data-n="${n}" aria-pressed="${+n===st.n}"><b>${n}</b>${unit(+n)}</button>`).join('');
+ $('sum').textContent=R(...t)+' ريال';$('who').textContent=who[st.n];
+ $('ttl').textContent=`خطتك: ${st.n} ${unit(st.n)}`;
+ const ch=D.map((d,i)=>same(d)?null:mode(i)).filter(Boolean);
+ for(const b of $('all').children)b.setAttribute('aria-pressed',ch.every(x=>x===b.dataset.m));
+ $('plan').innerHTML=D.map((d,i)=>{const c=add(keys(d,i)).map(Math.round);return `<div class="day"><b>${i+1}</b><div><p>${text(d,i)}</p><small>${d.n==='—'?'يوم السفر':'المبيت: '+d.n}${c[1]?' · '+R(...c)+' ريال':''}</small>${same(d)?'':`<br><span class="seg" role="group" aria-label="نوع اليوم ${i+1}"><button id="d${i}s" data-i="${i}" data-m="s" aria-pressed="${mode(i)==='s'}">سياحة</button><button id="d${i}a" data-i="${i}" data-m="a" aria-pressed="${mode(i)==='a'}">أكشن</button></span>`}</div></div>`}).join('');
+ try{localStorage.setItem('bali-plan',JSON.stringify(st))}catch(e){}
+}
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.n=+b.dataset.n;draw();document.querySelector(`[data-n="${st.n}"]`).focus()}});
+$('all').addEventListener('click',e=>{const b=e.target.closest('button');if(b){plans[st.n].forEach((d,i)=>put(i,b.dataset.m));draw()}});
+$('plan').addEventListener('click',e=>{const b=e.target.closest('button');if(b){put(b.dataset.i,b.dataset.m);draw();$(b.id).focus()}});
+$('copy').addEventListener('click',async()=>{const x=`خطة بالي ${st.n} ${unit(st.n)}\n`+plans[st.n].map((d,i)=>`اليوم ${i+1}: ${text(d,i)}${d.n==='—'?'':' (المبيت: '+d.n+')'}`).join('\n')+`\nالتذاكر والأنشطة: ${R(...total())} ريال للشخص تقريباً`;
+ let ok=true;try{await navigator.clipboard.writeText(x)}catch(e){const t=document.createElement('textarea');t.value=x;t.style.cssText='position:fixed;top:0;opacity:0';document.body.append(t);t.select();t.setSelectionRange(0,x.length);try{ok=document.execCommand('copy')}catch(e){ok=false}t.remove()}$('copy').textContent=ok?'انتسخت':'ما قدرنا ننسخها';setTimeout(()=>$('copy').textContent='انسخ خطتي',2000)});
+const row=k=>{const p=P[k];return `<div class="row"><span>${p.t}</span><span><b>${R(Math.round(p.lo),Math.round(p.hi))} ريال</b><small>${p.l}</small></span></div>`};
+$('nav').innerHTML=regs.map((r,i)=>`<a href="#area-${i}">${r.t.split(':')[0]}</a>`).join('');
+$('areas').innerHTML=regs.map((r,i)=>`<div class="area" id="area-${i}"><h3>${r.t}</h3><p>${r.d}</p><div class="cols">${r.k.length?`<div><h4>الأماكن</h4>${r.k.map(row).join('')}${r.x.map(x=>`<div class="row"><span>${x[0]}</span><span><b>${x[1]}</b></span></div>`).join('')}</div>`:''}${r.a.length?`<div><h4>الأكشن</h4>${r.a.map(row).join('')}</div>`:''}</div></div>`).join('');
+$('cards').innerHTML=cards.map(c=>`<div class="card"><b>${c[0]}</b><div><b>${c[1]}</b><br>${c[2]}</div></div>`).join('');
+addEventListener('hashchange',()=>{const g=/^#plan-(\d+)$/.exec(location.hash);if(g&&plans[g[1]]){st.n=+g[1];draw()}});
+draw();
+}
+</script></body></html>
